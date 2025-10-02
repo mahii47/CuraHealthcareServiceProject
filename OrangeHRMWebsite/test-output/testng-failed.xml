@@ -10,6 +10,12 @@
           <include name="loginTest"/>
         </methods>
       </class> <!-- in.co.website.test.LoginTest -->
+      <class name="in.co.website.test.DashboardTest">
+        <methods>
+          <include name="ClickonMyList"/>
+          <include name="EnterForm"/>
+        </methods>
+      </class> <!-- in.co.website.test.DashboardTest -->
     </classes>
   </test> <!-- OrangeHRM Tests(failed) -->
 </suite> <!-- Failed suite [TestSuite] -->
